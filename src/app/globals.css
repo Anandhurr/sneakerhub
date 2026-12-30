@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(139, 92, 246, 0.22), transparent 28rem),
+    radial-gradient(circle at 85% 85%, rgba(76, 29, 149, 0.18), transparent 26rem),
+    #09070f;
+}
